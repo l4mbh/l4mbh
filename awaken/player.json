@@ -48,7 +48,15 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "achievement",
+      "subject": "weekend-warrior",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-06T23:18:58.599Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -87,8 +95,8 @@
     },
     {
       "id": "weekend-warrior",
-      "tier": 1,
-      "value": 29
+      "tier": 2,
+      "value": 30
     },
     {
       "id": "gate-opener",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 29
+      "value": 28
     },
     {
       "id": "daily-grinder",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-06",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-05",
         "cleared": 0,
@@ -486,5 +499,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-05T23:12:59.280Z"
+  "syncedAt": "2026-12-06T23:18:58.599Z"
 }
