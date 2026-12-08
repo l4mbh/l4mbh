@@ -2,20 +2,20 @@
   "login": "l4mbh",
   "level": 6,
   "overall": "B",
-  "overallPercentile": 0.8362765156793049,
+  "overallPercentile": 0.8364055121610022,
   "layout": "bento",
   "class": {
-    "name": "Blade Master",
-    "element": "Lightning",
-    "from": "TypeScript"
+    "name": "Illusionist",
+    "element": "Wind",
+    "from": "HTML"
   },
   "title": "Veteran",
   "stats": [
     {
       "code": "STR",
-      "value": 217,
+      "value": 218,
       "rank": "B",
-      "percentile": 0.8303680678789371
+      "percentile": 0.8311149312174775
     },
     {
       "code": "AGI",
@@ -76,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 217
+      "value": 218
     },
     {
       "id": "unbroken",
@@ -95,8 +95,8 @@
     },
     {
       "id": "weekend-warrior",
-      "tier": 2,
-      "value": 30
+      "tier": 1,
+      "value": 29
     },
     {
       "id": "gate-opener",
@@ -151,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 28
+      "value": 29
     },
     {
       "id": "daily-grinder",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-07",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-06",
         "cleared": 0,
@@ -480,11 +485,6 @@
         "date": "2026-10-08",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-07",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 1,
@@ -499,5 +499,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-06T23:18:58.599Z"
+  "syncedAt": "2026-12-08T05:40:14.970Z"
 }
