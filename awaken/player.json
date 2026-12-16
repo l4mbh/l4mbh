@@ -78,7 +78,7 @@
     {
       "id": "night-owl",
       "tier": 1,
-      "value": 29
+      "value": 28
     },
     {
       "id": "early-bird",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-15",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-14",
         "cleared": 0,
@@ -472,11 +477,6 @@
         "date": "2026-10-16",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-15",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 1,
@@ -491,5 +491,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-15T13:17:01.379Z"
+  "syncedAt": "2026-12-16T08:01:07.257Z"
 }
