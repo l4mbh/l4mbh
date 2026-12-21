@@ -2,7 +2,7 @@
   "login": "l4mbh",
   "level": 6,
   "overall": "B",
-  "overallPercentile": 0.8364055121610022,
+  "overallPercentile": 0.8338566468679365,
   "layout": "bento",
   "class": {
     "name": "Illusionist",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 9,
+      "value": 8,
       "rank": "A",
-      "percentile": 0.9145434310833055
+      "percentile": 0.8870569955105061
     },
     {
       "code": "LUK",
@@ -101,7 +101,7 @@
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 8
+      "value": 7
     },
     {
       "id": "raider",
@@ -186,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-21",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-20",
         "cleared": 0,
@@ -480,11 +485,6 @@
         "date": "2026-10-22",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-21",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 1,
@@ -499,5 +499,5 @@
       "average"
     ]
   },
-  "syncedAt": "2026-12-20T20:34:16.311Z"
+  "syncedAt": "2026-12-21T23:33:02.172Z"
 }
