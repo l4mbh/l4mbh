@@ -2,7 +2,7 @@
   "login": "l4mbh",
   "level": 6,
   "overall": "B",
-  "overallPercentile": 0.8338566468679365,
+  "overallPercentile": 0.8365339262450421,
   "layout": "bento",
   "class": {
     "name": "Illusionist",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 218,
+      "value": 219,
       "rank": "B",
-      "percentile": 0.8311149312174775
+      "percentile": 0.8318563209752011
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 8,
+      "value": 9,
       "rank": "A",
-      "percentile": 0.8870569955105061
+      "percentile": 0.9145434310833055
     },
     {
       "code": "LUK",
@@ -49,6 +49,13 @@
     }
   ],
   "events": [
+    {
+      "kind": "achievement",
+      "subject": "night-owl",
+      "from": "1",
+      "to": "2",
+      "at": "2026-12-22T21:55:44.568Z"
+    },
     {
       "kind": "achievement",
       "subject": "weekend-warrior",
@@ -76,7 +83,7 @@
     {
       "id": "relentless",
       "tier": 1,
-      "value": 218
+      "value": 219
     },
     {
       "id": "unbroken",
@@ -85,13 +92,13 @@
     },
     {
       "id": "night-owl",
-      "tier": 1,
-      "value": 28
+      "tier": 2,
+      "value": 30
     },
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 2
+      "value": 0
     },
     {
       "id": "weekend-warrior",
@@ -101,7 +108,7 @@
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 7
+      "value": 8
     },
     {
       "id": "raider",
@@ -151,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 27
+      "value": 28
     },
     {
       "id": "daily-grinder",
@@ -166,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 15
+      "value": 17
     },
     {
       "id": "boss-slayer",
@@ -176,7 +183,7 @@
     {
       "id": "escape-artist",
       "tier": 1,
-      "value": 5
+      "value": 6
     },
     {
       "id": "collector",
@@ -186,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-22",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-12-21",
         "cleared": 0,
@@ -480,24 +492,19 @@
         "date": "2026-10-23",
         "cleared": 2,
         "total": 3
-      },
-      {
-        "date": "2026-10-22",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 1,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 15,
+    "questsDone": 17,
     "bosses": [],
-    "escapes": 5,
+    "escapes": 6,
     "kinds": [
       "contribute",
       "commit",
       "average"
     ]
   },
-  "syncedAt": "2026-12-21T23:33:02.172Z"
+  "syncedAt": "2026-12-22T21:55:44.568Z"
 }
